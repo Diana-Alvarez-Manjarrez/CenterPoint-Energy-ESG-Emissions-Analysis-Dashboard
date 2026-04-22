@@ -1,4 +1,8 @@
 # CenterPoint Energy ESG & Emissions Analysis Dashboard
+
+<img width="624" height="358" alt="Centerpoint Energy dash" src="https://github.com/user-attachments/assets/d387b931-d644-43f4-9a44-48ca9c6dc9d9" />
+
+
 ## Project Overview
 
 This project analyzes environmental performance metrics to evaluate sustainability trends and identify opportunities for operational and environmental improvements. The analysis focuses on key indicators including Scope 1, 2, and 3 CO2e emissions, energy generation, renewable energy output, coal usage, hazardous waste production, greenhouse gas (GHG) intensity, and non-GHG pollutant emissions.
