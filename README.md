@@ -1,7 +1,7 @@
 # CenterPoint Energy ESG & Emissions Analysis Dashboard
 
 <img width="624" height="358" alt="Centerpoint Energy dash" src="https://github.com/user-attachments/assets/d387b931-d644-43f4-9a44-48ca9c6dc9d9" />
-
+[Centerpoint.Energy.Project.pdf](https://github.com/user-attachments/files/26990487/Centerpoint.Energy.Project.pdf)
 
 ## Project Overview
 
